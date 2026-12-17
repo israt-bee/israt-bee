@@ -1,4 +1,4 @@
- <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Israt%20Jahan%20Riya&fontSize=48&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering&descAlignY=58&animation=fadeIn" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=200&section=header&text=Israt%20Jahan%20Riya&fontSize=48&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20Software%20Engineering&descAlignY=58&animation=fadeIn" width="100%" alt="header"/>
 
 <div align="center">
 
@@ -12,27 +12,33 @@
 
 ### 👩‍💻 About me
 
-```python
-class IsratJahanRiya:
-    def __init__(self):
-        self.role      = "Software Engineering graduate (Major in Data Science)"
-        self.university = "Daffodil International University, Dhaka"
-        self.location  = "Dhaka, Bangladesh"
-        self.focus     = ["Machine Learning", "Explainable AI", "Data Analysis"]
-        self.currently = "Building GDM-XAI, my thesis on gestational diabetes prediction"
-        self.believes  = "A model is only useful if people can understand and trust it"
+Hi! I'm a detail-oriented **Software Engineering graduate (Major in Data Science)** from Daffodil International University, Dhaka, with hands-on experience in Artificial Intelligence, Data Science, and Software Development.
 
-    def say_hi(self):
-        return "Open to opportunities. Let's talk data!"
-```
+I enjoy turning raw, messy data into models that actually hold up, and I care about making AI **explainable**, because a model is only useful if people can understand and trust it.
+
+- 📍 Dhaka, Bangladesh
+- 🎯 Interested in Machine Learning, Explainable AI, and Data Analysis
+- 🤝 Strengths: problem solving, mentoring, teamwork, and adaptability
+- 💬 Open to opportunities, let's talk data!
 
 ---
 
-### 🔭 Currently working on
+### 🧭 How I approach a data problem
 
-> **GDM-XAI:** an interpretable stacking ensemble for gestational diabetes detection. It uses SMOTE for class imbalance and SHAP / LIME so that predictions can be explained to a clinician, not just accurate on paper.
+<div align="center">
 
-[![View project](https://img.shields.io/badge/View%20Project-GDM--XAI-1f6feb?style=for-the-badge&logo=github)](https://github.com/israt-bee/GDM-XAI-An-Interpretable-Stacking-Ensemble-Framework-for-Gestational-Diabetes-Detection)
+`🧹 Clean` &nbsp;➜&nbsp; `🔍 Explore` &nbsp;➜&nbsp; `🛠️ Engineer features` &nbsp;➜&nbsp; `🤖 Model` &nbsp;➜&nbsp; `📏 Evaluate` &nbsp;➜&nbsp; `💡 Explain`
+
+</div>
+
+| Step | What I do |
+|------|-----------|
+| 🧹 **Clean** | Turn raw, messy data into something a model can learn from |
+| 🔍 **Explore** | EDA and statistical analysis to find the real patterns |
+| 🛠️ **Engineer** | Build features that carry signal, handle class imbalance (e.g. SMOTE) |
+| 🤖 **Model** | Compare approaches instead of trusting the first one that works |
+| 📏 **Evaluate** | Check that results hold up, not just look good on paper |
+| 💡 **Explain** | Use SHAP and LIME so people can understand and trust the predictions |
 
 ---
 
