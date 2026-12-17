@@ -1,16 +1,22 @@
-## Hi there 👋
+ # Hi, I'm Israt Jahan Riya 👋
 
-<!--
-**israt-bee/israt-bee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering graduate (Major in Data Science) from Daffodil International University, interested in Artificial Intelligence, Data Science, and Software Development.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on
+**GDM-XAI:** an explainable stacking ensemble model for gestational diabetes prediction (my thesis project), using SMOTE, SHAP and LIME.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- **Languages:** Python, SQL, Java, C, R (basic), JavaScript
+- **Data Science:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+- **Web:** HTML5, CSS3, React.js
+- **Database:** MySQL
+
+## 📂 Projects
+- [GDM-XAI: Gestational Diabetes Prediction](https://github.com/israt-bee/GDM-XAI-An-Interpretable-Stacking-Ensemble-Framework-for-Gestational-Diabetes-Detection)
+- [Rainfall Prediction](https://github.com/israt-bee/Rainfall-Prediction-using-Machine-Learning)
+- [Flight Reservation System](https://github.com/israt-bee/ObjectOrientedDesignFlightReservation)
+- [Mutual Fund SIP Investment and Goal Planner](https://github.com/israt-bee/Mutual-Fund-SIP-Investment-and-Goal-Planner)
+
+## 📫 Connect with me
+- LinkedIn: [israt-jahan-riya](https://www.linkedin.com/in/israt-jahan-riya-9321ba266)
+- Email: isratria30@gmail.com
